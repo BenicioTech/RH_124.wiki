@@ -5,6 +5,7 @@
 Challenge
 Command needed to find answer
 solution
+
 Prepare a man page for printing
 Man -k
 Man -k filename
